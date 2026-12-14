@@ -1,0 +1,6 @@
+# MindGolf connector proxy for mcp.mindgolf.ai (Netlify Edge Functions).
+# Nothing is built: Netlify publishes the tiny static folder and runs the edge function
+# in netlify/edge-functions/ on every path. No environment variable or secret is needed.
+[build]
+  publish = "public"
+  edge_functions = "netlify/edge-functions"
